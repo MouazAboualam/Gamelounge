@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "823253864730",
+    "project_id": "mafia-game-c8244",
+    "storage_bucket": "mafia-game-c8244.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:823253864730:android:bc861f4c2ad1f1e3001ca3",
+        "android_client_info": {
+          "package_name": "com.example.mafia_game"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGvKAWQ5rcawJpdmkL3nf3LuMzK07-jcw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
